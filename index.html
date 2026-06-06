@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para el amor de mi vida</title>
+    <style>
+        /* Estilos Generales y Fondo */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ffe6eb; /* Rosa pastel de fondo */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Corazones de fondo animados */
+        .decoracion-corazon {
+            position: absolute;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 24px;
+            pointer-events: none;
+            animation: flotar 6s linear infinite;
+        }
+
+        /* Posiciones variadas para los corazones de fondo */
+        .c1 { top: 10%; left: 10%; animation-delay: 0s; }
+        .c2 { top: 70%; left: 15%; animation-delay: 2s; }
+        .c3 { top: 20%; right: 12%; animation-delay: 1.5s; }
+        .c4 { top: 75%; right: 10%; animation-delay: 3s; }
+        .c5 { top: 45%; left: 5%; animation-delay: 4s; }
+        .c6 { top: 40%; right: 6%; animation-delay: 0.5s; }
+
+        @keyframes flotar {
+            0% { transform: translateY(0) scale(1); opacity: 0.7; }
+            50% { transform: translateY(-20px) scale(1.2); opacity: 1; }
+            100% { transform: translateY(0) scale(1); opacity: 0.7; }
+        }
+
+        /* Tarjeta de la Carta */
+        .carta-contenedor {
+            background-color: #ffffff; /* Blanco para la carta */
+            max-width: 550px;
+            width: 90%;
+            padding: 40px;
+            margin: 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2); /* Sombra rosa suave */
+            border: 3px solid #ffb6c1; /* Borde rosa claro */
+            text-align: center;
+            box-sizing: border-box;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Detalles de corazones en las esquinas de la carta */
+        .carta-contenedor::before, .carta-contenedor::after {
+            content: "♥";
+            position: absolute;
+            color: #ffb6c1;
+            font-size: 30px;
+        }
+        .carta-contenedor::before { top: 15px; left: 20px; }
+        .carta-contenedor::after { bottom: 15px; right: 20px; }
+
+        /* Título o Encabezado */
+        h1 {
+            color: #ff69b4; /* Rosa fuerte/fucsia para resaltar */
+            font-size: 28px;
+            margin-bottom: 25px;
+            font-family: 'Georgia', serif;
+        }
+
+        /* Texto de la carta */
+        p {
+            color: #555555;
+            font-size: 17px;
+            line-height: 1.8;
+            text-align: justify;
+            margin-bottom: 20px;
+            white-space: pre-line; /* Mantiene los saltos de línea */
+        }
+
+        /* Despedida destacada */
+        .despedida {
+            font-weight: bold;
+            color: #ff69b4;
+            font-size: 19px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        /* Decoración de corazón central al final */
+        .corazon-final {
+            color: #ff69b4;
+            font-size: 35px;
+            margin-top: 15px;
+            display: inline-block;
+            animation: latido 1.2s infinite;
+        }
+
+        @keyframes latido {
+            0% { transform: scale(1); }
+            20% { transform: scale(1.1); }
+            40% { transform: scale(1); }
+            60% { transform: scale(1.15); }
+            80% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="decoracion-corazon c1">♥</div>
+    <div class="decoracion-corazon c2">♥</div>
+    <div class="decoracion-corazon c3">♥</div>
+    <div class="decoracion-corazon c4">♥</div>
+    <div class="decoracion-corazon c5">♥</div>
+    <div class="decoracion-corazon c6">♥</div>
+
+    <div class="carta-contenedor">
+        <h1>Para Ti...</h1>
+        
+        <p>Bien, soy muy malisimo con las palabras, pero lo voy a intentar, porqué te amo.
+
+        ¿Sabes? Jamás imaginé tener una oportunidad contigo, creí que si te lo decía me vería estúpido o apresurado, tenía miedo, pero una noche, pasó algo que no me podía creer, una oportunidad, ¿cómo pasó? No tengo ni idea, pero estoy agradecido y muy feliz contigo. Me has enseñado lo que es sentirse amado y comprendido de verdad, cada día siento que me enamoro más y más de ti, me tienes tontito de amor. Cada día que pasa me imagino un día en el que ambos estaremos juntos, ganandole totalmente a la distancia, en una casa con muchos muchos catos, y nosotros acostados en el sofá, abrazados y dándonos muchos kisses.
+
+        Esas son mis metas, amarte, darte todo todo mi love, cuidarte, escucharte y estar para ti en las buenas y en las malas, porqué eres el amor de mi vida. Te amo mucho mucho, corazón; y jamás lo dudes, jamás jamás.</p>
+        
+        <div class="despedida">Juntos 4ever, mwak.</div>
+        <div class="corazon-final">♥</div>
+    </div>
+
+</body>
+</html>
